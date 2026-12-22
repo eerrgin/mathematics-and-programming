@@ -6,6 +6,9 @@ A free, bilingual, original learning resource that explains the difference and c
 
 Matematik ile programlama arasındaki farkı ve bağlantıyı temel kavramlardan gerçek algoritmalara kadar açıklayan ücretsiz, iki dilli ve özgün bir öğrenme kaynağı.
 
+## Browser introduction / Tarayıcı tanıtım sayfası
+- **[Open the interactive learning homepage / Tarayıcıda öğrenme sayfasını aç](https://eerrgin.github.io/mathematics-and-programming/)**
+
 ## Start here / Buradan başlayın
 - [Türkçe rehber](README_TR.md)
 - [English guide](README_EN.md)
