@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090f1d">
+  <meta name="description" content="Matematik ve programlamanın kesişimini temelden ileri seviyeye taşıyan, Türkçe ve İngilizce açık öğrenme kaynağı.">
+  <title>Mathematics × Programming — Açık Öğrenme Alanı</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090f1d;--panel:#101a2b;--panel2:#142238;--line:rgba(170,195,225,.14);--text:#edf4ff;--muted:#a6b5ca;--cyan:#65d9e8;--lime:#b6ed9a;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 5%,rgba(46,115,145,.18),transparent 34%),radial-gradient(ellipse at 8% 35%,rgba(82,119,88,.12),transparent 30%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:750;letter-spacing:.02em}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--text)}
+    .lang{border:1px solid var(--line);background:#111c2d;color:var(--text);border-radius:999px;padding:8px 13px;cursor:pointer}
+    .hero{padding:92px 0 68px;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:48px}.eyebrow{color:var(--lime);font-size:12px;font-weight:750;letter-spacing:.18em;text-transform:uppercase}.hero h1{font-size:clamp(42px,6.5vw,76px);line-height:1.04;letter-spacing:-.055em;margin:18px 0 22px;max-width:760px}.hero h1 em{font-style:normal;color:var(--cyan)}.lead{color:var(--muted);font-size:clamp(17px,2vw,20px);max-width:660px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:700;border:1px solid var(--line);transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--cyan);color:#06121b;border-color:var(--cyan)}.secondary{background:rgba(255,255,255,.035)}
+    .formula{border:1px solid var(--line);background:linear-gradient(145deg,rgba(22,39,61,.92),rgba(12,22,37,.92));border-radius:24px;padding:28px;box-shadow:0 24px 70px rgba(0,0,0,.22);position:relative;overflow:hidden}.formula:after{content:"";position:absolute;width:190px;height:190px;border:1px solid rgba(101,217,232,.18);border-radius:50%;right:-75px;top:-75px;box-shadow:0 0 0 24px rgba(101,217,232,.035),0 0 0 50px rgba(101,217,232,.025)}.formula small{color:var(--muted);letter-spacing:.13em;text-transform:uppercase}.equation{font:clamp(25px,4vw,38px)/1.35 Georgia,serif;margin:30px 0;color:var(--lime)}.formula p{color:var(--muted);margin:0;font-size:14px}
+    section{padding:42px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}.section-head h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.035em;margin:0}.section-head p{color:var(--muted);max-width:490px;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(17,29,47,.92),rgba(13,23,39,.92));border-radius:18px;padding:22px;min-height:185px;transition:border-color .2s,transform .2s}.card:hover{border-color:rgba(101,217,232,.45);transform:translateY(-3px)}.num{font-size:12px;color:var(--cyan);letter-spacing:.12em}.card h3{margin:12px 0 7px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}.card .arrow{display:block;margin-top:17px;color:var(--lime);font-size:13px;font-weight:700}
+    .statement{margin:42px 0;padding:28px 30px;border-left:3px solid var(--cyan);background:rgba(101,217,232,.055);border-radius:0 16px 16px 0;color:#dce9f6;font-size:clamp(17px,2vw,21px)}.statement strong{color:var(--lime)}
+    .path{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{padding:18px;border:1px solid var(--line);border-radius:15px;background:rgba(16,26,43,.7)}.step b{display:block;color:var(--cyan);font-size:13px;margin-bottom:6px}.step span{font-size:14px;color:var(--muted)}
+    .final{padding:55px 25px;text-align:center;border:1px solid var(--line);border-radius:24px;background:linear-gradient(120deg,rgba(101,217,232,.08),rgba(182,237,154,.06));margin:55px 0}.final h2{font-size:clamp(28px,4vw,40px);margin:0 0 10px}.final p{color:var(--muted);margin:0 auto;max-width:610px}.final .actions{justify-content:center}
+    footer{border-top:1px solid var(--line);padding:24px 0 34px;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}footer a:hover{color:var(--cyan)}
+    [data-en]{display:none}.english [data-tr]{display:none}.english [data-en]{display:initial}.english p[data-en],.english h1[data-en],.english h2[data-en],.english h3[data-en],.english span[data-en],.english div[data-en]{display:block}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:28px;padding:65px 0 40px}.formula{max-width:560px}.grid{grid-template-columns:repeat(2,1fr)}.path{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
+    @media(max-width:520px){.wrap{width:min(100% - 28px,var(--max))}header{height:66px}.hero{padding-top:50px}.hero h1{font-size:clamp(39px,12vw,57px)}.grid{grid-template-columns:1fr}.card{min-height:0}.section-head{display:block}.section-head p{margin-top:8px}.path{grid-template-columns:1fr 1fr}.step{padding:14px}.formula{padding:22px}.final{padding:38px 18px;margin:38px 0}.btn{width:100%}.actions{width:100%}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#top">MATH<span>×</span>CODE</a>
+  <nav class="navlinks" aria-label="Ana menü"><a href="#konular">Konular</a><a href="#yol">Öğrenme yolu</a><a href="#hakkinda">Yaklaşım</a></nav>
+  <button class="lang" id="lang" type="button" aria-label="Switch language">EN / TR</button>
+</div></header>
+<main id="top" class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow" data-tr>Açık kaynak • Türkçe + English</div><div class="eyebrow" data-en>Open learning • Turkish + English</div>
+      <h1 data-tr>Matematiği anla.<br><em>Kodu düşün.</em></h1><h1 data-en>Understand math.<br><em>Think in code.</em></h1>
+      <p class="lead" data-tr>Matematik ve programlama arasındaki bağı temelden ileri seviyeye keşfet. Kavramları, algoritmaları, örnekleri ve uygulama projelerini tek bir öğrenme alanında bir araya getir.</p>
+      <p class="lead" data-en>Explore the connection between mathematics and programming, from foundations to advanced topics. Learn concepts, algorithms, examples and practical projects in one open resource.</p>
+      <div class="actions"><a class="btn primary" href="README_TR.md" data-tr>Öğrenmeye başla ↗</a><a class="btn primary" href="README_EN.md" data-en>Start learning ↗</a><a class="btn secondary" href="https://github.com/eerrgin/mathematics-and-programming" target="_blank" rel="noopener">GitHub deposu ↗</a></div>
+    </div>
+    <aside class="formula" aria-label="Mathematics and programming concept">
+      <small data-tr>Temel fikir</small><small data-en>Core idea</small>
+      <div class="equation">f(x) → algorithm → output</div>
+      <p data-tr>Matematik modeli kurar ve doğrular. Programlama bu modeli çalıştırılabilir adımlara dönüştürür.</p><p data-en>Mathematics builds and validates models. Programming turns those models into executable steps.</p>
+    </aside>
+  </section>
+  <section id="hakkinda">
+    <div class="statement" data-tr>Matematik bize <strong>neyin doğru olduğunu</strong> anlamayı; programlama ise bu bilgiyi <strong>çalışan sistemlere dönüştürmeyi</strong> öğretir. İkisini birlikte öğrenmek, yalnızca kod yazmayı değil, doğru problem çözmeyi geliştirir.</div>
+    <div class="statement" data-en>Mathematics helps us understand <strong>what is true</strong>; programming teaches us to turn that knowledge into <strong>working systems</strong>. Learning both develops not only coding skills, but rigorous problem-solving.</div>
+  </section>
+  <section id="konular">
+    <div class="section-head"><h2 data-tr>Keşif alanları</h2><h2 data-en>Explore the topics</h2><p data-tr>Temel kavramlardan gerçek uygulamalara uzanan düzenli bir öğrenme haritası.</p><p data-en>A structured learning map, from core concepts to practical applications.</p></div>
+    <div class="grid">
+      <a class="card" href="01-foundations/"><span class="num">01 / FOUNDATIONS</span><h3 data-tr>Matematiksel temeller</h3><h3 data-en>Mathematical foundations</h3><p data-tr>Sayılar, kümeler, mantık, bağıntılar ve fonksiyonlar.</p><p data-en>Numbers, sets, logic, relations and functions.</p><span class="arrow">Konuları incele ↗</span></a>
+      <a class="card" href="02-algebra/"><span class="num">02 / ALGEBRA</span><h3 data-tr>Cebir ve denklemler</h3><h3 data-en>Algebra and equations</h3><p data-tr>Değişkenler, ifadeler, eşitlikler ve sembolik düşünme.</p><p data-en>Variables, expressions, equations and symbolic thinking.</p><span class="arrow">Konuları incele ↗</span></a>
+      <a class="card" href="03-logic/"><span class="num">03 / LOGIC</span><h3 data-tr>Mantık ve algoritmalar</h3><h3 data-en>Logic and algorithms</h3><p data-tr>Koşullar, doğruluk tabloları, akış ve algoritmik tasarım.</p><p data-en>Conditions, truth tables, flow and algorithm design.</p><span class="arrow">Konuları incele ↗</span></a>
+      <a class="card" href="04-functions/"><span class="num">04 / FUNCTIONS</span><h3 data-tr>Fonksiyonlar ve modelleme</h3><h3 data-en>Functions and modeling</h3><p data-tr>Girdi-çıktı ilişkileri, dönüşümler ve matematiksel modeller.</p><p data-en>Input-output relations, transformations and mathematical models.</p><span class="arrow">Konuları incele ↗</span></a>
+      <a class="card" href="05-calculus/"><span class="num">05 / CALCULUS</span><h3 data-tr>Analiz ve değişim</h3><h3 data-en>Calculus and change</h3><p data-tr>Limit, türev, integral ve sayısal yaklaşımlar.</p><p data-en>Limits, derivatives, integrals and numerical methods.</p><span class="arrow">Konuları incele ↗</span></a>
+      <a class="card" href="16-advanced/"><span class="num">06 / ADVANCED</span><h3 data-tr>İleri matematik ve bilgisayar bilimi</h3><h3 data-en>Advanced math and computer science</h3><p data-tr>Graf teorisi, optimizasyon, kriptografi ve daha fazlası.</p><p data-en>Graph theory, optimization, cryptography and more.</p><span class="arrow">Konuları incele ↗</span></a>
+    </div>
+  </section>
+  <section id="yol">
+    <div class="section-head"><h2 data-tr>Öğrenme yolu</h2><h2 data-en>Learning path</h2><p data-tr>Küçük adımlarla ilerle; her kavramı kod ve problem çözme pratiğiyle pekiştir.</p><p data-en>Move in small steps; reinforce each concept with code and problem-solving practice.</p></div>
+    <div class="path">
+      <div class="step"><b>01 — TEMEL</b><span data-tr>Kavramları ve matematiksel dili öğren.</span><span data-en>Learn the concepts and mathematical language.</span></div>
+      <div class="step"><b>02 — ANLA</b><span data-tr>Örnekleri çöz, nedenini açıkla.</span><span data-en>Solve examples and explain why they work.</span></div>
+      <div class="step"><b>03 — KODLA</b><span data-tr>Fikirleri algoritmaya ve koda dönüştür.</span><span data-en>Turn ideas into algorithms and code.</span></div>
+      <div class="step"><b>04 — ÜRET</b><span data-tr>Projeler geliştir, test et ve iyileştir.</span><span data-en>Build projects, test and improve them.</span></div>
+    </div>
+  </section>
+  <section class="final">
+    <h2 data-tr>Bilgiyi birlikte inşa edelim.</h2><h2 data-en>Build knowledge together.</h2>
+    <p data-tr>Bu kaynak açık, geliştirilebilir ve herkesin katkısına uygun olacak şekilde hazırlanıyor. Kaynağı incele, öğren, katkıda bulun.</p><p data-en>This resource is open, extensible and designed for community contributions. Explore it, learn and contribute.</p>
+    <div class="actions"><a class="btn primary" href="https://github.com/eerrgin/mathematics-and-programming" target="_blank" rel="noopener">Projeyi GitHub'da aç ↗</a><a class="btn secondary" href="CONTRIBUTING.md">Katkı rehberi</a></div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Mathematics × Programming</span><span><a href="https://eerrgin.github.io/ergin-kaplan/">Ergin Kaplan</a> · <a href="https://github.com/eerrgin/mathematics-and-programming">GitHub</a></span></div></footer>
+<script>
+  const btn=document.getElementById('lang');btn.addEventListener('click',()=>{const en=document.body.classList.toggle('english');document.documentElement.lang=en?'en':'tr';btn.textContent=en?'TR / EN':'EN / TR';});document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
