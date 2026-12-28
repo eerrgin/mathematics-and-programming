@@ -1,5 +1,7 @@
 # Mathematics & Programming | Matematik ve Programlama
 
+**Project owner and author: Ergin Kaplan** · [GitHub @eerrgin](https://github.com/eerrgin) · [Personal profile](https://eerrgin.github.io/ergin-kaplan/)
+
 > **Two languages, one logical world. / İki dil, tek bir mantık dünyası.**
 
 A free, bilingual, original learning resource that explains the difference and connection between mathematics and programming—from foundational ideas to practical algorithms.
